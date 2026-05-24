@@ -69,7 +69,7 @@ Se verificó que RabbitMQ estaba corriendo correctamente:
 .\rabbitmqctl.bat status
 ```
 
-<!-- CAPTURA 3: Salida del comando rabbitmqctl status mostrando el servidor activo -->
+
 
 ### 3.5 Acceso al panel de administración
 
@@ -77,7 +77,7 @@ Se abrió el navegador en `http://localhost:15672` con las credenciales:
 - **Usuario:** guest
 - **Contraseña:** guest
 
-<!-- CAPTURA 4: Panel de administración de RabbitMQ en el navegador -->
+
 
 ### 3.6 Crear usuario administrador
 
@@ -106,11 +106,10 @@ Se generó el proyecto desde [https://start.spring.io](https://start.spring.io) 
 | Java | 17 |
 | Dependency | Spring for RabbitMQ (AMQP) |
 
-<!-- CAPTURA 5: Pantalla de start.spring.io con la configuración del proyecto -->
+
 
 Se descargó el ZIP, se descomprimió y se abrió en VS Code.
 
-<!-- CAPTURA 6: Proyecto abierto en VS Code mostrando la estructura de archivos -->
 
 ---
 
@@ -331,8 +330,6 @@ Con RabbitMQ corriendo, se ejecutó la aplicación desde la terminal de VS Code:
 mvn spring-boot:run
 ```
 
-<!-- CAPTURA 7: Terminal de VS Code mostrando el comando mvn spring-boot:run -->
-
 ### Resultado obtenido
 
 ```
@@ -340,7 +337,6 @@ mvn spring-boot:run
 [Receiver] ha recibido el mensaje "Hello world!"
 ```
 
-<!-- CAPTURA 8: Terminal mostrando la salida final con los dos mensajes del productor y consumidor -->
 
 ---
 
